@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mohammed Nadhil | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:rgba(15,23,42,0.95);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+nav{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 20px;
+}
+
+.logo{
+    font-size:1.5rem;
+    font-weight:700;
+    color:#38bdf8;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#38bdf8;
+}
+
+section{
+    min-height:100vh;
+    padding:100px 10%;
+}
+
+.hero{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+.hero h1 span{
+    color:#38bdf8;
+}
+
+.hero h3{
+    font-size:1.4rem;
+    margin-bottom:20px;
+    color:#cbd5e1;
+}
+
+.hero p{
+    max-width:700px;
+    line-height:1.8;
+    color:#94a3b8;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 30px;
+    background:#38bdf8;
+    color:#000;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:600;
+}
+
+.title{
+    text-align:center;
+    font-size:2.2rem;
+    margin-bottom:40px;
+    color:#38bdf8;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    margin-bottom:10px;
+    color:#38bdf8;
+}
+
+.card p{
+    color:#cbd5e1;
+}
+
+.about{
+    text-align:center;
+    max-width:900px;
+    margin:auto;
+    line-height:1.9;
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+.skill{
+    background:#1e293b;
+    padding:12px 20px;
+    border-radius:30px;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin:10px 0;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#020617;
+    color:#94a3b8;
+}
+
+.fade{
+    opacity:0;
+    transform:translateY(30px);
+    transition:all .8s ease;
+}
+
+.fade.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:2.2rem;
+    }
+
+    nav ul{
+        gap:12px;
+        font-size:14px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <div class="logo">MN</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Hi, I'm <span>Mohammed Nadhil</span></h1>
+    <h3>EEE Student | Future Electrical Engineer</h3>
+
+    <p>
+        I am a first-year Diploma student in Electrical and Electronics
+        Engineering at SSM Polytechnic College, Tirur. Passionate about
+        electrical technology, wiring, and engineering innovation.
+        My goal is to become a skilled Electrical Engineer and contribute
+        to the future of technology.
+    </p>
+
+    <a href="#contact" class="btn">Contact Me</a>
+</section>
+
+<section id="about">
+    <h2 class="title fade">About Me</h2>
+
+    <div class="about fade">
+        <p>
+            I am Mohammed Nadhil from Changaramkulam, Kerala. Currently
+            studying in the 2nd Semester of Diploma in Electrical and
+            Electronics Engineering (EEE) at SSM Polytechnic College,
+            Tirur. I enjoy learning about electrical and electronic systems,
+            improving my technical skills, and exploring engineering concepts.
+            My career ambition is to become a successful Electrical Engineer,
+            while also exploring opportunities in the Merchant Navy.
+        </p>
+    </div>
+</section>
+
+<section id="education">
+    <h2 class="title fade">Education</h2>
+
+    <div class="grid">
+        <div class="card fade">
+            <h3>Diploma in EEE</h3>
+            <p>
+                SSM Polytechnic College, Tirur<br>
+                First Year - 2nd Semester
+            </p>
+        </div>
+
+        <div class="card fade">
+            <h3>SSLC</h3>
+            <p>
+                GHSS Mookkuthala<br>
+                Percentage: 89%
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="title fade">Skills</h2>
+
+    <div class="skills fade">
+        <div class="skill">Electrical Wiring</div>
+        <div class="skill">AutoCAD</div>
+        <div class="skill">Electrical Fundamentals</div>
+        <div class="skill">Basic Python</div>
+        <div class="skill">Problem Solving</div>
+        <div class="skill">Communication Skills</div>
+        <div class="skill">PowerPoint</div>
+    </div>
+</section>
+
+<section id="achievements">
+    <h2 class="title fade">Achievements</h2>
+
+    <div class="grid">
+        <div class="card fade">
+            <h3>Mime Competition</h3>
+            <p>Won 3rd Prize in College Mime Competition.</p>
+        </div>
+
+        <div class="card fade">
+            <h3>Inter Polytechnic Championship</h3>
+            <p>Preparing to participate and represent my college.</p>
+        </div>
+
+        <div class="card fade">
+            <h3>Career Goal</h3>
+            <p>Future Electrical Engineer with a passion for technology and innovation.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="title fade">Contact</h2>
+
+    <div class="contact fade">
+        <p><strong>Name:</strong> Mohammed Nadhil</p>
+        <p><strong>Email:</strong> nadhiln01@gmail.com</p>
+        <p><strong>Location:</strong> Changaramkulam, Kerala</p>
+        <p><strong>Date of Birth:</strong> 29 October 2008</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Mohammed Nadhil | Portfolio Website
+</footer>
+
+<script>
+const faders = document.querySelectorAll('.fade');
+
+const observer = new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+        if(entry.isIntersecting){
+            entry.target.classList.add('show');
+        }
+    });
+});
+
+faders.forEach(el=>{
+    observer.observe(el);
+});
+</script>
+
+</body>
+</html>
